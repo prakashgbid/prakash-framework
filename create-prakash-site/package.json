@@ -1,6 +1,6 @@
 {
   "name": "create-prakash-site",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "CLI scaffold for new sites in the prakash-framework ecosystem",
   "bin": {
     "create-prakash-site": "./dist/bin.js"

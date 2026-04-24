@@ -1,6 +1,6 @@
 {
   "name": "@prakashgbid/events",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Typed event bus for cross-package pub/sub",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

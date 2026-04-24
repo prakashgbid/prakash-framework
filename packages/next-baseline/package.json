@@ -1,6 +1,6 @@
 {
   "name": "@prakashgbid/next-baseline",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Opinionated Next.js 14+ App Router baseline with middleware and security headers",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

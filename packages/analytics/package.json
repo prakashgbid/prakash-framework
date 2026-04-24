@@ -1,6 +1,6 @@
 {
   "name": "@prakashgbid/analytics",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Privacy-first analytics adapter (GA4, Plausible, custom)",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

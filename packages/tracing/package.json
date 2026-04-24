@@ -1,6 +1,6 @@
 {
   "name": "@prakashgbid/tracing",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "OpenTelemetry tracing setup and span helpers",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

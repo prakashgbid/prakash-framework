@@ -1,6 +1,6 @@
 {
   "name": "@prakashgbid/site-config",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Typed site configuration schema and validation",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

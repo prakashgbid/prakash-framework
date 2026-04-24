@@ -1,6 +1,6 @@
 {
   "name": "@prakashgbid/test-kit",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Shared test utilities, fixtures, and factory helpers",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

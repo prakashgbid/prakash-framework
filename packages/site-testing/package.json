@@ -1,6 +1,6 @@
 {
   "name": "@prakashgbid/site-testing",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Site-level Playwright test utilities and shared fixtures",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

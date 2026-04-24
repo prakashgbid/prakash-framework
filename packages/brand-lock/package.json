@@ -1,6 +1,6 @@
 {
   "name": "@prakashgbid/brand-lock",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Enforced brand tokens and design constraints across sites",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

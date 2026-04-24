@@ -1,6 +1,6 @@
 {
   "name": "@prakashgbid/accessibility",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "WCAG 2.2 AA axe-core integration and reporting",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

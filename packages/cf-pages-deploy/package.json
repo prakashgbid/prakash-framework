@@ -1,6 +1,6 @@
 {
   "name": "@prakashgbid/cf-pages-deploy",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Cloudflare Pages deployment helpers and config generators",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

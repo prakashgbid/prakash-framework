@@ -1,6 +1,6 @@
 {
   "name": "@prakashgbid/site-ui-themeable",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "CSS custom-property based theming system for site-ui-primitives",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

@@ -1,6 +1,6 @@
 {
   "name": "@prakashgbid/logger",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Structured, leveled logging with pluggable transports",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
