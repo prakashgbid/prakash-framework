@@ -1,0 +1,56 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ci:
+    name: Build, Test, Typecheck, Lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9.15.0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'pnpm'
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build
+        run: pnpm build
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Test
+        run: pnpm test
+
+      - name: Scope-purity check
+        run: |
+          # Verify no T1 package imports T2/T3 packages
+          echo "Checking import boundaries..."
+          for pkg in packages/logger packages/events packages/metrics packages/tracing packages/errors packages/config packages/secrets packages/test-kit; do
+            if [ -d "$pkg" ]; then
+              if grep -r "@prakashgbid/behavior-testing\|@prakashgbid/accessibility\|@prakashgbid/brand-lock\|@prakashgbid/next-baseline\|@prakashgbid/site-ui" "$pkg/src" 2>/dev/null; then
+                echo "❌ Tier 1 package $pkg imports Tier 2/3 — boundary violation!"
+                exit 1
+              fi
+            fi
+          done
+          echo "✅ Scope-purity check passed"
